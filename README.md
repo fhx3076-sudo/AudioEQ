@@ -65,13 +65,17 @@
 
 ## 截图
 
-| MIUIX 深色 | MIUIX 浅色 | Material 3 浅色 |
+| MIUIX 深色首屏 | MIUIX 浅色首屏 | MIUIX 菜单 |
 |---|---|---|
-| ![](docs/screenshots/01-miuix-dark.png) | ![](docs/screenshots/02-miuix-light.png) | ![](docs/screenshots/04-m3-light.png) |
+| ![](docs/screenshots/01-miuix-dark.png) | ![](docs/screenshots/02-miuix-light.png) | ![](docs/screenshots/03-miuix-menu.png) |
 
-| 10 段均衡曲线 | Material 3 深色 | 外观设置 |
+| MIUIX 深色外观 | Material 3 浅色首屏 | Material 3 深色曲线 |
 |---|---|---|
-| ![](docs/screenshots/03-miuix-eq.png) | ![](docs/screenshots/05-m3-dark.png) | ![](docs/screenshots/06-appearance.png) |
+| ![](docs/screenshots/04-miuix-dark-appearance.png) | ![](docs/screenshots/05-m3-light.png) | ![](docs/screenshots/06-m3-dark-eq.png) |
+
+| Material 3 深色外观 | Material 3 浅色试听列表 |
+|---|---|
+| ![](docs/screenshots/07-m3-dark-appearance.png) | ![](docs/screenshots/08-m3-light-tracks.png) |
 
 ## 安装
 
