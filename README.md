@@ -76,9 +76,9 @@
 ## 安装
 
 1. 安装客户端 APK（任选其一）：
-   - 下载本仓库 **Releases** 里的 `音质优化-AudioEQ-v4.1.apk`；
+   - 下载本仓库 [Releases](https://github.com/fhx3076-sudo/AudioEQ/releases/tag/v4.1) 里的 `AudioEQ-v4.1.apk`；
    - 或自行构建（见下文）。
-2. 在 Magisk 中刷入 `音质优化-Magisk模块-v2.6.zip`（Magisk → 模块 → 从本地安装）。
+2. 在 Magisk 中刷入 `AudioEQ-Magisk-v2.6.zip`（Magisk → 模块 → 从本地安装）。
 3. 重启设备。
 4. 打开 App，右上角菜单 →「重新检测环境」，看到「环境检测通过」即说明全局引擎已在运行。
 
