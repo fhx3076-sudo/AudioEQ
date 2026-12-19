@@ -1,0 +1,6 @@
+id=audioeq
+name=音质优化 AudioEQ
+version=v2.6
+versionCode=8
+author=97数码
+description=以 root 守护进程在系统全局音频输出（session 0）上挂载 DynamicsProcessing，提供 10 段均衡（31Hz–16kHz，含原声与 7 套 ColorOS / 网友配方预设）、低音增强、响度补偿与防破音，对所有应用的声音生效。
